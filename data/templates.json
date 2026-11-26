@@ -1,0 +1,399 @@
+{
+  "common": {
+    "theme": {
+      "primaryColor": "#0f5c4d",
+      "secondaryColor": "#c87d4b",
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Bricolage Grotesque"
+    },
+    "Footer": {
+      "logo": "/main logo/footer logo.webp",
+      "logoAlt": "Klyra BioPharma Logo",
+      "quickLinksTitle": "Quick Links",
+      "quickLinks": [
+        {
+          "id": "fl-home",
+          "label": "Home",
+          "href": "/#hero"
+        },
+        {
+          "id": "fl-about",
+          "label": "About Us",
+          "href": "/#about"
+        },
+        {
+          "id": "fl-services",
+          "label": "Therapeutics",
+          "href": "/#services"
+        },
+        {
+          "id": "fl-why",
+          "label": "Quality Systems",
+          "href": "/#why-choose-us"
+        },
+        {
+          "id": "fl-partners",
+          "label": "Partners",
+          "href": "/#partners"
+        },
+        {
+          "id": "fl-faq",
+          "label": "FAQ",
+          "href": "/#faq"
+        }
+      ],
+      "address": "123 Main St, New York, NY, USA",
+      "phone": "+1 00000 00000",
+      "phoneHref": "tel:+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "copyrightText": "© 2026 Klyra BioPharma. All rights reserved. Powered by Lestow"
+    }
+  },
+  "categories": {
+    "BioPharma": {
+      "sections": {
+        "Header": {
+          "variants": {
+            "BioPharmaHeader2": {
+              "logo": "/main logo/header logo.webp",
+              "logoAlt": "Klyra BioPharma Logo",
+              "navLinks": [
+                {
+                  "id": "nav-home",
+                  "label": "Home",
+                  "href": "/#hero"
+                },
+                {
+                  "id": "nav-about",
+                  "label": "About",
+                  "href": "/#about"
+                },
+                {
+                  "id": "nav-services",
+                  "label": "Therapeutics",
+                  "href": "/#services"
+                },
+                {
+                  "id": "nav-quality",
+                  "label": "Quality",
+                  "href": "/#why-choose-us"
+                },
+                {
+                  "id": "nav-partners",
+                  "label": "Partners",
+                  "href": "/#partners"
+                },
+                {
+                  "id": "nav-faq",
+                  "label": "FAQ",
+                  "href": "/#faq"
+                }
+              ],
+              "ctaText": "Partner With Us",
+              "ctaHref": "/#contact",
+              "mobileMenuAriaLabel": "Open navigation menu",
+              "closeMenuAriaLabel": "Close navigation menu"
+            }
+          }
+        },
+        "Hero": {
+          "variants": {
+            "BioPharmaHero2": {
+              "title": "Sterile Formulation Science Built for",
+              "titleHighlight": "Clinical Precision",
+              "image": "/showcase/klyra-formulation.jpg",
+              "imageAlt": "Analytical chemist conducting formulation stability testing"
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "BioPharmaAboutUs2": {
+              "title": "Bridging Molecular Discovery and Hospital-Grade Reliability",
+              "description": "Founded by formulation chemists and clinical pharmacologists, Klyra BioPharma operates integrated R&D laboratories and cGMP aseptic suites designed to eliminate bottlenecks between bench discovery and bedside delivery. Our multidisciplinary teams collaborate directly with biotech sponsors and hospital pharmacy directors from early pre-formulation through commercial scale-up.",
+              "secondaryDescription": "Every therapeutic batch undergoes orthogonal analytical characterization—including LC-MS/MS, capillary electrophoresis, and dynamic light scattering—alongside rigorous endotoxin screening and container-closure integrity testing before lot release.",
+              "tertiaryDescription": "With robotic isolator fill-finish lines, validated -80°C to 8°C cold-chain logistics, and complete eCTD Module 3 CMC dossier authoring, we ensure consistent therapeutic potency and uninterrupted clinical supply across global regulatory jurisdictions.",
+              "image": "/facility/klyra-rd-center.jpg",
+              "imageAlt": "Klyra BioPharma analytical formulation laboratory",
+              "badgeValue": "ISO 13485 & cGMP",
+              "badgeLabel": "FDA & EMA Audited Suites"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "BioPharmaServices2": {
+              "title": "Specialized Formulations Across Five Core Modalities",
+              "subtitle": "Scalable development and commercial cGMP manufacturing engineered for complex clinical molecules.",
+              "items": [
+                {
+                  "id": "srv-mab",
+                  "code": "KLY-01",
+                  "title": "Monoclonal Antibody Biologics",
+                  "category": "Immunology & Oncology",
+                  "summary": "High-titer mammalian cell culture and multi-step chromatography yielding low-aggregate mAb drug substance.",
+                  "formulation": "Subcutaneous & IV Infusion",
+                  "image": "/offerings/klyra-monoclonal.jpg",
+                  "imageAlt": "Monoclonal antibody research and purification laboratory"
+                },
+                {
+                  "id": "srv-lyo",
+                  "code": "KLY-02",
+                  "title": "Lyophilized Sterile Injectables",
+                  "category": "Critical Care",
+                  "summary": "Precision freeze-drying cycles that stabilize labile biologics and small molecules for rapid bedside reconstitution.",
+                  "formulation": "2R–50R Glass Vials",
+                  "image": "/offerings/klyra-lyophilized.jpg",
+                  "imageAlt": "Sterile lyophilized pharmaceutical vials"
+                },
+                {
+                  "id": "srv-lipo",
+                  "code": "KLY-03",
+                  "title": "Liposomal & LNP Carriers",
+                  "category": "Targeted Delivery",
+                  "summary": "Microfluidic encapsulation systems engineered for narrow particle-size distribution and high payload retention.",
+                  "formulation": "50–120 nm Lipid Vesicles",
+                  "image": "/offerings/klyra-liposomal.jpg",
+                  "imageAlt": "Microfluidic lipid nanoparticle formulation equipment"
+                },
+                {
+                  "id": "srv-pep",
+                  "code": "KLY-04",
+                  "title": "Synthetic Peptide Therapeutics",
+                  "category": "Metabolic & Endocrine",
+                  "summary": "Long-acting depot and pre-filled pen formulations optimizing bioavailability and patient adherence.",
+                  "formulation": "Prefilled Cartridges & Pens",
+                  "image": "/offerings/klyra-peptide.jpg",
+                  "imageAlt": "Pharmaceutical peptide synthesis and quality testing"
+                },
+                {
+                  "id": "srv-oph",
+                  "code": "KLY-05",
+                  "title": "Preservative-Free Ophthalmics",
+                  "category": "Specialty Sterile",
+                  "summary": "Blow-fill-seal and multi-dose sterile dropper systems formulated for ocular comfort and zero irritation.",
+                  "formulation": "Unit-Dose Sterile Ampoules",
+                  "image": "/offerings/klyra-ophthalmic.jpg",
+                  "imageAlt": "Precision sterile ophthalmic formulation inspection"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "BioPharmaWhyChooseUs2": {
+              "title": "Engineered for Zero-Defect Release and Rapid Tech Transfer",
+              "subtitle": "From raw excipient qualification to serialization, every stage is governed by automated batch records and continuous environmental monitoring.",
+              "primaryImage": "/quality/klyra-qa-lab.jpg",
+              "primaryImageAlt": "Quality control specialist reviewing chromatographic purity data",
+              "secondaryImage": "/quality/klyra-cold-chain.jpg",
+              "secondaryImageAlt": "Temperature-controlled pharmaceutical distribution vault",
+              "stats": [
+                {
+                  "id": "wcs-1",
+                  "value": "14 Days",
+                  "label": "Average Batch Release"
+                },
+                {
+                  "id": "wcs-2",
+                  "value": "0.02%",
+                  "label": "Deviation Rate Across Lots"
+                },
+                {
+                  "id": "wcs-3",
+                  "value": "24/7",
+                  "label": "Cold-Chain Telemetry"
+                }
+              ],
+              "features": [
+                {
+                  "id": "wcf-1",
+                  "number": "01",
+                  "title": "Quality-by-Design (QbD) Protocols",
+                  "description": "Design-of-experiments modeling locks critical quality attributes before scale-up begins.",
+                  "icon": "flask"
+                },
+                {
+                  "id": "wcf-2",
+                  "number": "02",
+                  "title": "21 CFR Part 11 Digital Compliance",
+                  "description": "Tamper-evident electronic signatures, audit trails, and real-time LIMS integration.",
+                  "icon": "award"
+                },
+                {
+                  "id": "wcf-3",
+                  "number": "03",
+                  "title": "Dual-Continent Cold Logistics",
+                  "description": "Validated thermal shippers with GPS + phase-change monitoring across 40+ countries.",
+                  "icon": "truck"
+                },
+                {
+                  "id": "wcf-4",
+                  "number": "04",
+                  "title": "Dedicated Pharmacovigilance",
+                  "description": "Proactive post-market stability pulls and 24-hour medical information response.",
+                  "icon": "heart"
+                }
+              ]
+            }
+          }
+        },
+        "Partners": {
+          "variants": {
+            "BioPharmaPartners2": {
+              "title": "Global Clinical & Hospital Network Partners",
+              "subtitle": "Trusted by biopharma innovators, academic medical centers, and cold-chain logistics leaders worldwide.",
+              "items": [
+                {
+                  "id": "pt-1",
+                  "name": "Nordic Cell Therapeutics",
+                  "sector": "Cell & Biologics",
+                  "region": "Stockholm"
+                },
+                {
+                  "id": "pt-2",
+                  "name": "St. Jude Regional Medical",
+                  "sector": "Hospital Network",
+                  "region": "New York"
+                },
+                {
+                  "id": "pt-3",
+                  "name": "Aetheris Oncology",
+                  "sector": "Targeted LNP",
+                  "region": "Boston"
+                },
+                {
+                  "id": "pt-4",
+                  "name": "Helios BioVentures",
+                  "sector": "Clinical Trials",
+                  "region": "Zurich"
+                },
+                {
+                  "id": "pt-5",
+                  "name": "Meridian Cold Logistics",
+                  "sector": "Ultra-Cold Chain",
+                  "region": "Frankfurt"
+                },
+                {
+                  "id": "pt-6",
+                  "name": "Vanguard BioAnalytics",
+                  "sector": "QC & Stability",
+                  "region": "Toronto"
+                },
+                {
+                  "id": "pt-7",
+                  "name": "Veridian Sterile Systems",
+                  "sector": "Aseptic Fill-Finish",
+                  "region": "Singapore"
+                },
+                {
+                  "id": "pt-8",
+                  "name": "Solstice Peptide Labs",
+                  "sector": "Synthetic Peptides",
+                  "region": "London"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "BioPharmaFaq2": {
+              "title": "Clear Answers for Clinical & Procurement Teams",
+              "subtitle": "Key specifications covering cGMP certifications, batch sizes, stability programs, and technology transfer timelines.",
+              "image": "/support/klyra-medical-team.jpg",
+              "imageAlt": "Klyra BioPharma medical and regulatory affairs specialists",
+              "supportLabel": "Need a Technical Dossier?",
+              "supportCaption": "Our regulatory affairs desk responds to CMC and quality audit requests within one business day.",
+              "supportCtaText": "Schedule a QA Call",
+              "supportCtaHref": "/#contact",
+              "items": [
+                {
+                  "id": "faq-1",
+                  "question": "Which regulatory standards govern Klyra BioPharma manufacturing suites?",
+                  "answer": "All commercial and clinical suites operate under current Good Manufacturing Practice (cGMP) aligned with US FDA 21 CFR Parts 210/211, EMA Annex 1 for sterile medicinal products, and ISO 13485 quality management standards."
+                },
+                {
+                  "id": "faq-2",
+                  "question": "What batch scales do you support from Phase I through commercial launch?",
+                  "answer": "We support flexible clinical batches starting at 500 vials for Phase I/II studies, scaling seamlessly to 150,000+ units per lot on our automated isolator fill-finish and lyophilization lines."
+                },
+                {
+                  "id": "faq-3",
+                  "question": "How long does an analytical method transfer and feasibility study take?",
+                  "answer": "Standard analytical method verification and excipient compatibility screening typically complete within 4 to 6 weeks, followed by a formal Quality-by-Design engineering run."
+                },
+                {
+                  "id": "faq-4",
+                  "question": "Do you provide ICH stability testing and regulatory CMC authoring?",
+                  "answer": "Yes. Our stability chambers cover real-time (2–8°C and 25°C/60% RH) and accelerated conditions per ICH Q1A(R2), and our regulatory team authors eCTD Module 3 CMC sections."
+                },
+                {
+                  "id": "faq-5",
+                  "question": "How is cold-chain integrity verified during international clinical shipments?",
+                  "answer": "Every cold-chain consignment includes NIST-traceable dual-probe data loggers and validated phase-change packaging qualified for 96 to 144 hours of thermal autonomy."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "BioPharmaContact2": {
+              "title": "Start a Formulation or Supply Conversation",
+              "subtitle": "Connect with our business development, medical affairs, or cGMP quality assurance specialists.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Dr. Elena Rostova",
+              "emailLabel": "Work Email",
+              "emailPlaceholder": "elena@organization.com",
+              "organizationLabel": "Organization / Hospital",
+              "organizationPlaceholder": "Biotech or Medical Center",
+              "messageLabel": "Program Details",
+              "messagePlaceholder": "Share your target modality, clinical phase, or sterile supply requirements...",
+              "submitText": "Submit Inquiry",
+              "successTitle": "Inquiry Received",
+              "successMessage": "Thank you for contacting Klyra BioPharma. A clinical and CMC specialist will respond within one business day.",
+              "resetButtonText": "Send Another Message"
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "BioPharmaHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "BioPharmaAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "BioPharmaServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "BioPharmaWhyChooseUs2"
+        },
+        {
+          "key": "Partners",
+          "component": "BioPharmaPartners2"
+        },
+        {
+          "key": "Faq",
+          "component": "BioPharmaFaq2"
+        },
+        {
+          "key": "Contact",
+          "component": "BioPharmaContact2"
+        }
+      ]
+    }
+  }
+}
